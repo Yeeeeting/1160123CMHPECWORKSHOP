@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>116年度訓練計畫評估委員會(PEC)工作坊｜線上報名</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E6; --white:#FFFDF8; --ink:#1B1B1B; --sub:#3D3931; --mute:#B9B2A3;
+  --orange:#FF8A3D; --yellow:#FFD54A;
+  --g1:#FF8A3D; --g2:#33B89A; --g3:#FF6F9F; --g4:#8C7CF0;
+  --radius:16px;
+  --en:'Barlow Condensed', sans-serif;
+  --zh:'Noto Sans TC', sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--zh);font-size:18px;background:var(--paper);color:var(--ink);line-height:1.75;overflow-x:hidden;position:relative}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+body::before{width:520px;height:520px;left:-160px;top:280px;background:radial-gradient(circle,var(--orange),var(--yellow) 55%,transparent 72%)}
+body::after{width:420px;height:420px;right:-140px;bottom:-60px;background:radial-gradient(circle,var(--yellow),#C8F0A0 55%,transparent 72%)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.en{font-family:var(--en);letter-spacing:.04em}
+.halftone{background-image:radial-gradient(var(--ink) 1.1px,transparent 1.3px);background-size:7px 7px}
+
+/* ---------- header ---------- */
+header{border-bottom:1.5px solid var(--ink)}
+.head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:22px 28px;max-width:1180px;margin:0 auto}
+.brand small{display:block;font-size:14px;color:var(--sub);letter-spacing:.08em}
+.brand b{font-family:var(--en);font-size:30px;letter-spacing:.12em;line-height:1.1}
+.logo{display:flex;align-items:center;gap:6px}
+.logo svg{height:58px;width:auto}
+.head-r{display:flex;justify-content:flex-end;align-items:center;gap:18px}
+.date-mini{display:flex;align-items:baseline;gap:6px;font-family:var(--en);font-weight:800;line-height:1}
+.date-mini .md{font-size:34px}
+.date-mini .yw{font-size:20px;font-family:var(--zh);font-weight:700}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;border:2px solid var(--ink);background:var(--white);border-radius:999px;padding:10px 22px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s, box-shadow .15s;box-shadow:3px 3px 0 var(--ink)}
+.pill:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.pill.dark{background:var(--ink);color:var(--white)}
+.pill.dark:hover{box-shadow:5px 5px 0 var(--orange)}
+
+/* ---------- marquee ---------- */
+.marquee{overflow:hidden;border-bottom:1.5px solid var(--ink);white-space:nowrap;padding:8px 0}
+.marquee .track{display:inline-block;animation:slide 38s linear infinite;font-family:var(--en);font-size:25px;font-weight:600;color:transparent;-webkit-text-stroke:1px #8F8778}
+.marquee.tags .track{color:var(--ink);-webkit-text-stroke:0;font-family:var(--zh);font-size:23px;font-weight:500;animation-duration:46s}
+.marquee.tags span{margin-right:42px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- section head ---------- */
+.sec{padding:84px 0 20px}
+.sec-head{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:2px dotted var(--ink);margin-bottom:36px}
+.sec-head .ic{width:26px;height:26px}
+.sec-head .en{font-weight:800;font-size:25px}
+.sec-head .zh{font-weight:700;font-size:18px;color:var(--sub)}
+
+/* ---------- hero ---------- */
+.hero>*{min-width:0}
+.hero{display:grid;grid-template-columns:1.05fr 1.25fr;gap:40px;align-items:center;padding-top:56px;position:relative}
+.ask{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:17px;padding-bottom:8px;border-bottom:1.5px dotted var(--ink);margin-bottom:22px}
+.big-en{font-family:var(--en);font-weight:800;font-size:clamp(48px,5.6vw,78px);line-height:.92;letter-spacing:.03em}
+.big-en .x{display:block;font-size:.55em;margin:6px 0 4px 4px}
+.hero h1{font-size:clamp(24px,2.6vw,32px);font-weight:900;margin:22px 0 14px;line-height:1.45}
+.hero p.lead{font-size:18px;color:var(--ink);max-width:520px}
+.hero-l{position:relative;padding-bottom:150px}
+.bubble-btn{position:relative;display:inline-block;margin-top:22px;border:2px solid var(--ink);background:var(--white);border-radius:22px;padding:8px 20px;font-weight:700;font-size:16px;text-decoration:none}
+.bubble-btn::after{content:"";position:absolute;left:34px;bottom:-11px;width:16px;height:16px;background:var(--white);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg)}
+.mascot-hero{position:absolute;left:0;bottom:-4px;width:250px}
+.floor-line{position:absolute;left:-100vw;right:-20px;bottom:0;border-bottom:1.5px solid var(--ink)}
+
+.capsule{position:relative;background:var(--white);border:1.5px solid var(--ink);border-radius:300px 0 0 300px;--bleed:max(0px, calc((100vw - 1180px) / 2));margin-right:calc(-1 * var(--bleed) - 28px);padding:54px calc(var(--bleed) + 48px) 54px 110px;min-height:520px;display:flex;flex-direction:column;justify-content:center}
+.capsule .label{display:flex;align-items:center;gap:10px;font-family:var(--en);font-weight:700;font-size:17px;letter-spacing:.1em;margin-bottom:20px}
+.capsule .label::after{content:"";width:46px;border-top:1.5px solid var(--ink)}
+.cap-date{display:flex;align-items:flex-end;gap:16px;line-height:.85}
+.cap-date .d{font-family:var(--en);font-weight:800;font-size:84px}
+.cap-date .yw{font-family:var(--zh);font-weight:900;font-size:30px;line-height:1;padding-bottom:8px}
+.cap-time{font-family:var(--en);font-size:34px;font-weight:700;margin:10px 0 22px}
+.info{list-style:none;display:grid;gap:12px;max-width:520px}
+.info li{display:grid;grid-template-columns:62px 1fr;gap:10px;font-size:17px;padding-bottom:10px;border-bottom:1px dashed var(--mute)}
+.info li b{font-weight:700;color:var(--sub);font-size:15px;padding-top:2px}
+.status{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stat{border:2px solid var(--ink);border-radius:12px;padding:8px 16px;background:var(--paper);min-width:110px}
+.stat small{display:block;font-size:14px;color:var(--sub)}
+.stat strong{font-family:var(--en);font-size:30px;line-height:1.1}
+.stat strong .u{font-family:var(--zh);font-size:15px;font-weight:700;margin-left:3px}
+.stat.hot{background:var(--yellow)}
+
+
+/* ---------- 立即報名 CTA ---------- */
+.cta{position:relative;display:inline-flex;align-items:center;gap:12px;white-space:nowrap;background:var(--orange);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:14px 34px;font-size:22px;font-weight:900;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .15s, box-shadow .15s}
+.cta .arr{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--yellow);font-size:20px;transition:transform .2s}
+.cta:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.cta:hover .arr{transform:translateX(4px)}
+.cta .due{position:absolute;top:-16px;right:-14px;background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:1px 10px;font-size:14px;font-weight:700;transform:rotate(8deg)}
+.cta.big{font-size:26px;padding:18px 44px;margin-top:28px;animation:nudge 2.6s ease-in-out infinite}
+.cta.big .arr{width:40px;height:40px;font-size:22px}
+@keyframes nudge{0%,88%,100%{transform:none}92%{transform:rotate(-2deg) scale(1.03)}96%{transform:rotate(2deg) scale(1.03)}}
+.cta-float{position:fixed;right:24px;bottom:24px;z-index:60;opacity:0;pointer-events:none;transform:translateY(20px);transition:opacity .25s, transform .25s}
+.cta-float.show{opacity:1;pointer-events:auto;transform:none}
+
+/* ---------- panels ---------- */
+.panel{position:relative;background:var(--white);border:2.5px solid var(--ink);border-radius:var(--radius);box-shadow:6px 6px 0 var(--ink)}
+.panel.tone::before{content:"";position:absolute;inset:auto -10px -10px auto;width:60%;height:60%;z-index:-1;border-radius:var(--radius);background-image:radial-gradient(var(--ink) 1.1px,transparent 1.3px);background-size:7px 7px;opacity:.5}
+
+/* ---------- timeline ---------- */
+.tl{display:grid;gap:18px;position:relative}
+.tl-row{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:stretch}
+.tl-time{font-family:var(--en);font-weight:800;font-size:26px;line-height:1.05;padding-top:18px;white-space:nowrap}
+.tl-card{padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.tl-card h3{font-size:20px;font-weight:900}
+.tl-card .who{font-size:15px;color:var(--sub)}
+.tag{display:inline-block;border:1.5px solid var(--ink);border-radius:999px;padding:1px 12px;font-size:14px;font-weight:700;white-space:nowrap;background:var(--paper)}
+.tl-row.rest .tl-card{box-shadow:none;border-style:dashed;background:transparent;padding:10px 22px}
+.tl-row.rest h3{font-size:17px;font-weight:700;color:var(--sub)}
+.tl-row.cafe .tl-card{background:var(--yellow);display:block}
+.cafe-rounds{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.cafe-rounds div{background:var(--white);border:2px solid var(--ink);border-radius:10px;padding:6px 10px;font-size:15px}
+.cafe-rounds b{font-family:var(--en);font-size:20px;display:block;line-height:1.1}
+
+/* ---------- world cafe ---------- */
+.cafe-intro{display:grid;grid-template-columns:1fr 200px;gap:30px;align-items:center;margin-bottom:34px}
+.cafe-intro p{font-size:18px;max-width:680px}
+.cafe-intro p strong{background:linear-gradient(transparent 60%,var(--yellow) 60%)}
+.themes{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:50px}
+.theme{padding:22px 20px 20px}
+.theme .letter{width:52px;height:52px;border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--en);font-weight:800;font-size:32px;margin-bottom:14px;background:var(--white);position:relative;overflow:hidden}
+.theme .letter::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--ink) 1px,transparent 1.2px);background-size:5px 5px;opacity:.22}
+.theme h3{font-size:20px;font-weight:900;line-height:1.4}
+.theme .lect{margin-top:12px;font-size:15px;color:var(--sub);border-top:1px dashed var(--mute);padding-top:10px}
+.theme .lect span{display:block;color:var(--ink);font-weight:500;font-size:16px}
+
+.route-box{display:block}
+.route-pick{padding:24px}
+.route-pick h3{font-size:20px;font-weight:900;margin-bottom:6px}
+.route-pick .hint{font-size:15px;color:var(--sub);margin-bottom:14px}
+.gbtns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.gbtn{border:2px solid var(--ink);background:var(--white);border-radius:999px;padding:6px 18px;font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px}
+.gbtn i{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--ink)}
+.gbtn[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.rot-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:2px 6px 8px 0}
+table.rot{width:100%;min-width:560px;border-collapse:separate;border-spacing:6px;font-size:15px}
+table.rot th{font-weight:700;padding:6px 4px;border-radius:8px;border:2px solid var(--ink);font-size:15px}
+table.rot th.rh{border:none;text-align:left;font-family:var(--en);font-size:17px;line-height:1.1;white-space:nowrap}
+table.rot th.rh small{display:block;font-family:var(--zh);font-size:14px;color:var(--sub);font-weight:500}
+table.rot td{border:1.5px solid var(--ink);border-radius:8px;padding:8px 6px;background:var(--white);text-align:center;vertical-align:middle;height:82px;transition:all .2s;line-height:1.35}
+table.rot td .nm span,.theme h3 span{display:block;white-space:nowrap}
+table.rot th.rh{vertical-align:middle}
+table.rot td b{font-family:var(--en);font-size:19px;display:block}
+table.rot.has-pick td{opacity:.5}
+table.rot.has-pick td.on{opacity:1;box-shadow:3px 3px 0 var(--ink);transform:translateY(-2px)}
+.route-say{margin-top:14px;min-height:44px;font-weight:700;font-size:17px}
+.route-say .chip{display:inline-block;border:2px solid var(--ink);border-radius:8px;padding:0 10px;margin:0 2px;font-family:var(--en);background:var(--white)}
+
+.floor{padding:24px}
+.floor h3{font-size:20px;font-weight:900;margin-bottom:4px}
+.floor .hint{font-size:15px;color:var(--sub);margin-bottom:16px}
+.rooms{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative}
+.room{border:2.5px solid var(--ink);border-radius:12px;padding:12px 14px;position:relative;transition:transform .2s}
+.room b{font-family:var(--en);font-size:34px;line-height:1}
+.room span{display:block;font-size:15px;font-weight:700}
+.room em{font-style:normal;font-size:14px;color:var(--sub)}
+.room.on{transform:scale(1.04);box-shadow:4px 4px 0 var(--ink)}
+.corridor{grid-column:1/-1;text-align:center;font-size:14px;color:var(--sub);border-top:1.5px dashed var(--ink);border-bottom:1.5px dashed var(--ink);padding:4px 0;letter-spacing:.3em}
+
+/* ---------- form ---------- */
+.form-sec{display:grid;grid-template-columns:60px 1fr;gap:26px}
+.v-label{writing-mode:vertical-rl;font-family:var(--en);font-weight:800;font-size:25px;letter-spacing:.2em;border-right:1.5px solid var(--ink);padding-right:14px;display:flex;align-items:center;gap:12px}
+.form-grid{display:grid;gap:34px}
+.step{padding:30px 32px 32px}
+.step-h{display:flex;align-items:flex-end;gap:14px;margin-bottom:22px}
+.step-h .no{font-family:var(--en);font-weight:800;font-size:64px;line-height:.8;-webkit-text-stroke:2px var(--ink);color:transparent}
+.step-h h3{font-size:24px;font-weight:900;line-height:1.2}
+.step-h h3 small{display:block;font-size:15px;font-weight:500;color:var(--sub);margin-top:4px}
+.step .say{position:absolute;right:26px;top:-28px;background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:6px 16px;font-size:15px;font-weight:700}
+.step .say::after{content:"";position:absolute;left:24px;bottom:-9px;width:13px;height:13px;background:var(--white);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 22px}
+.field{display:flex;flex-direction:column;gap:6px;position:relative}
+.field.span2{grid-column:span 2}
+.field.full{grid-column:1/-1}
+.field label,.field .lab{font-size:16px;font-weight:700}
+.req{color:#E0521C;margin-left:3px}
+.field input[type=text],.field input[type=email],.field input[type=tel]{font-family:inherit;font-size:18px;padding:11px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);outline:none;transition:box-shadow .15s, background .15s;width:100%}
+.field input::placeholder{color:#7A7366;opacity:1}
+.field input:focus{background:var(--white);box-shadow:4px 4px 0 var(--orange)}
+.field .note{font-size:14px;color:var(--sub)}
+.err{display:none;position:relative;margin-top:6px;align-self:flex-start;background:var(--ink);color:var(--white);font-size:15px;font-weight:700;padding:4px 12px;border-radius:14px}
+.err::before{content:"";position:absolute;left:16px;top:-5px;width:10px;height:10px;background:var(--ink);transform:rotate(45deg)}
+.field.bad .err{display:inline-block}
+.field.bad input{border-color:#E0521C}
+.chip-group{display:flex;flex-direction:column;gap:12px}
+.chip-row{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.chip-row .rl{font-size:14px;color:var(--sub);font-weight:700;width:46px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:6px 16px;font-size:17px;font-weight:700;background:var(--white);transition:all .15s;cursor:pointer;user-select:none}
+.chip span:hover{background:var(--paper)}
+.chip input:checked+span{background:var(--ink);color:var(--white);box-shadow:3px 3px 0 var(--orange)}
+.chip input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.tasks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.task{position:relative}
+.task input{position:absolute;opacity:0;pointer-events:none}
+.task .card{display:block;border:2.5px solid var(--ink);border-radius:14px;padding:16px 16px 14px;background:var(--white);cursor:pointer;min-height:72px;display:flex;flex-direction:column;justify-content:center;transition:all .15s;position:relative}
+.task .card b{font-size:18px;display:block;line-height:1.35}
+.task .card small{font-size:14px;color:var(--sub)}
+.task .stamp{position:absolute;right:10px;top:10px;width:30px;height:30px;border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--white);transform:scale(.6) rotate(-20deg);opacity:0;transition:all .2s}
+.task input:checked+.card{background:var(--yellow);box-shadow:4px 4px 0 var(--ink);transform:translate(-2px,-2px)}
+.task input:checked+.card .stamp{opacity:1;transform:scale(1) rotate(-12deg)}
+.task input:focus-visible+.card{outline:3px solid var(--orange);outline-offset:2px}
+.other-input{display:none;margin-top:12px}
+.other-input.show{display:block}
+.submit-zone{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:10px 4px}
+.submit-zone p{font-size:15px;color:var(--sub);max-width:560px}
+.btn-go{position:relative;border:3px solid var(--ink);background:var(--ink);color:var(--white);font-size:23px;font-weight:900;padding:16px 46px;border-radius:999px;box-shadow:6px 6px 0 var(--orange);transition:transform .15s, box-shadow .15s;overflow:hidden}
+.btn-go:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--orange)}
+.btn-go:disabled{background:var(--mute);border-color:var(--mute);box-shadow:none;transform:none;cursor:not-allowed}
+.closed-note{display:none;padding:22px 26px;font-weight:700;font-size:18px;background:var(--yellow)}
+
+/* ---------- dialog ---------- */
+dialog{border:none;background:transparent;padding:0;max-width:560px;width:calc(100% - 32px);margin:auto}
+dialog::backdrop{background:rgba(27,27,27,.55)}
+.dlg{padding:28px 30px}
+.dlg h3{font-size:25px;font-weight:900;margin-bottom:4px}
+.dlg .hint{font-size:15px;color:var(--sub);margin-bottom:16px}
+.sum{list-style:none;display:grid;gap:0;margin-bottom:22px}
+.sum li{display:grid;grid-template-columns:100px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed var(--mute);font-size:17px}
+.sum li b{color:var(--sub);font-size:15px;padding-top:2px}
+.dlg-btns{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+.dlg-btns .pill{box-shadow:3px 3px 0 var(--ink)}
+
+/* ---------- success ---------- */
+.success{display:none;position:relative;overflow:hidden;padding:56px 40px 44px;text-align:center}
+.success .burst{position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg,rgba(27,27,27,.13) 0deg 1.4deg,transparent 1.4deg 9deg);-webkit-mask:radial-gradient(circle,transparent 26%,#000 60%);mask:radial-gradient(circle,transparent 26%,#000 60%);animation:spin 60s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.success .inner{position:relative}
+.boom{display:inline-block;margin-bottom:18px;font-weight:900;font-size:64px;line-height:1;color:var(--yellow);text-shadow:2px 0 0 var(--ink),-2px 0 0 var(--ink),0 2px 0 var(--ink),0 -2px 0 var(--ink),2px 2px 0 var(--ink),-2px -2px 0 var(--ink),2px -2px 0 var(--ink),-2px 2px 0 var(--ink),6px 6px 0 var(--ink);transform:rotate(-6deg);animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{transform:scale(.2) rotate(-30deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}
+.success h3{font-size:32px;font-weight:900;margin:14px 0 6px}
+.success .msg{font-size:17px;color:var(--ink);max-width:560px;margin:0 auto 22px}
+.success .sum{max-width:480px;margin:0 auto 26px;text-align:left;background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:6px 18px}
+.success .sum li:last-child{border-bottom:none}
+.cal-btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.remind{display:inline-flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;border:2px dashed var(--ink);border-radius:14px;padding:12px 20px;font-size:16px;background:var(--white)}
+.remind b{font-family:var(--en);font-size:19px}
+
+/* ---------- footer ---------- */
+footer{margin-top:90px;border-top:1.5px solid var(--ink);padding:34px 0 40px;font-size:16px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px}
+.foot h4{font-family:var(--en);font-size:18px;letter-spacing:.1em;margin-bottom:6px}
+.foot p{color:var(--ink)}
+.copy{margin-top:26px;font-size:14px;color:var(--sub)}
+
+main,header,footer,.marquee{overflow-x:clip}
+.demo-flag{position:fixed;left:12px;top:12px;z-index:50;background:var(--ink);color:var(--yellow);font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .head{grid-template-columns:1fr auto;padding:16px 20px}
+  .logo{display:none}
+  .hero{grid-template-columns:1fr;gap:20px}
+  .hero-l{padding-bottom:170px}
+  .capsule{margin-right:0;border-radius:var(--radius);padding:34px 26px;min-height:auto;border-width:2.5px;box-shadow:6px 6px 0 var(--ink)}
+  .cap-date .d{font-size:87px}
+  .themes{grid-template-columns:repeat(2,1fr)}
+  .route-box{grid-template-columns:1fr}
+  .cafe-intro{grid-template-columns:1fr}
+  .cafe-intro svg{display:none}
+  .fields{grid-template-columns:1fr 1fr}
+  .tasks{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .cap-date .d{font-size:54px}
+  .cap-date .yw{font-size:22px;padding-bottom:4px}
+  .capsule{padding:30px 22px}
+  .info li{grid-template-columns:52px 1fr}
+  .date-mini .md{font-size:34px}
+  .head-r .pill{padding:8px 14px;font-size:15px}
+  .head-r{gap:10px}
+  .date-mini{display:none}
+  .head{gap:10px}
+  .brand small{font-size:14px}
+  .brand b{font-size:23px}
+  .tl-row{grid-template-columns:1fr;gap:6px}
+  .tl-time{padding-top:0;font-size:25px}
+  .tl-card{flex-direction:column;align-items:flex-start}
+  .cafe-rounds{grid-template-columns:1fr 1fr}
+  .themes{grid-template-columns:1fr}
+  .theme h3{min-height:0}
+  .form-sec{grid-template-columns:1fr}
+  .v-label{writing-mode:horizontal-tb;border-right:none;border-bottom:1.5px solid var(--ink);padding:0 0 8px}
+  .step{padding:26px 20px}
+  .step .say{right:14px}
+  .fields{grid-template-columns:1fr}
+  .field.span2{grid-column:auto}
+  .tasks{grid-template-columns:1fr}
+  .btn-go{width:100%}
+  .head-r .cta{font-size:16px;padding:8px 16px;gap:8px;box-shadow:3px 3px 0 var(--ink)}
+  .head-r .cta .arr{width:24px;height:24px;font-size:14px}
+  .cta.big{font-size:22px;padding:16px 28px;width:100%;justify-content:center}
+  .cta-float{left:16px;right:16px;bottom:16px;justify-content:center;font-size:20px}
+  .boom{font-size:44px}
+  .success{padding:44px 20px 34px}
+  .sum li{grid-template-columns:84px 1fr}
+  table.rot{font-size:14px;border-spacing:4px;min-width:440px}
+  .route-pick{padding:20px 14px}
+  table.rot td{height:74px;padding:6px 4px}
+}
+@media (prefers-reduced-motion:reduce){
+  .marquee .track,.success .burst,.cta.big{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="head">
+    <div class="brand">
+      <small>奇美醫療財團法人奇美醫院教學部</small>
+      <b>PEC WORKSHOP</b>
+    </div>
+    <div class="logo" aria-hidden="true">
+      <!-- 原創線條字標：P E C -->
+      <svg viewBox="0 0 230 70" fill="none" stroke="#1B1B1B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 62 V10 H34 a14 14 0 0 1 0 28 H10"/>
+        <circle cx="34" cy="24" r="4" fill="#1B1B1B"/>
+        <path d="M58 14 l8 -6 M62 22 l10 -4"/>
+        <rect x="82" y="10" width="44" height="52" rx="4"/>
+        <path d="M82 36 H116 M82 22 H126 M82 50 H126"/>
+        <path d="M184 18 a24 24 0 1 0 0 36"/>
+        <circle cx="168" cy="36" r="10"/>
+        <circle cx="168" cy="36" r="3" fill="#1B1B1B"/>
+        <path d="M200 8 q10 8 0 16 q-10 8 0 16 q10 8 0 16" stroke-width="2"/>
+        <path d="M214 14 q6 5 0 10 q-6 5 0 10" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="head-r">
+      <div class="date-mini"><span class="md">116/01/23</span><span class="yw">(六)</span></div>
+      <a class="cta" href="#entry">立即報名<span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq1"></div></div>
+
+<!-- ============ HERO ============ -->
+<main>
+<section class="wrap hero" id="top">
+  <div class="hero-l">
+    <div class="ask">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B1B1B" stroke-width="2"><path d="M4 5h16v11H9l-5 4z" fill="#FFD54A"/><path d="M10 9.2a2 2 0 1 1 2.6 1.9c-.5.2-.6.5-.6 1v.4M12 14.4v.1"/></svg>
+      What is PEC？
+    </div>
+    <div class="big-en">PROGRAM<span class="x">×</span>EVALUATION</div>
+    <h1>116年度<br>訓練計畫評估委員會(PEC)工作坊</h1>
+    <p class="lead">本工作坊以能力導向醫學教育(CBME)為基礎，說明訓練計畫評估委員會(PEC)如何定期檢視與修訂訓練計畫，並以世界咖啡館形式進行分組討論。會後請各職類運用所學精進年度訓練計畫，完成年度訓練計畫報告書(APE)</p>
+    <a class="bubble-btn" href="#flow">工作坊進行方式 ↓</a>
+
+    <!-- 原創角色：抱著計畫書的人 -->
+    <svg class="mascot-hero" viewBox="0 0 260 160" fill="none" stroke="#1B1B1B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M70 160 C70 120 86 104 112 104 C138 104 154 120 154 160" fill="#FFFDF8"/>
+      <circle cx="112" cy="70" r="34" fill="#FFFDF8"/>
+      <path d="M78 66 C76 38 98 30 114 32 C134 32 150 46 146 72 C138 56 126 50 112 54 C100 46 88 52 78 66Z" fill="#1B1B1B"/>
+      <ellipse cx="102" cy="76" rx="2.6" ry="4" fill="#1B1B1B" stroke="none"/>
+      <ellipse cx="124" cy="76" rx="2.6" ry="4" fill="#1B1B1B" stroke="none"/>
+      <path d="M106 90 q7 5 14 0"/>
+      <path d="M92 84 h4 M128 84 h4" stroke="#FF8A3D" stroke-width="3"/>
+      <rect x="122" y="112" width="46" height="48" rx="4" fill="#FFD54A" transform="rotate(-8 145 136)"/>
+      <path d="M134 124 h22 M134 134 h22 M134 144 h14" transform="rotate(-8 145 136)"/>
+      <path d="M120 128 q10 -4 16 4"/>
+      <!-- 咖啡杯小角色 -->
+      <path d="M200 120 h40 l-5 38 h-30z" fill="#FFFDF8"/>
+      <path d="M240 128 q14 2 10 16 q-3 8 -13 6"/>
+      <circle cx="213" cy="136" r="2" fill="#1B1B1B" stroke="none"/>
+      <circle cx="227" cy="136" r="2" fill="#1B1B1B" stroke="none"/>
+      <path d="M216 145 q4 3 8 0"/>
+      <path d="M212 110 q-6 -8 0 -16 q6 -8 0 -16 M228 110 q-6 -8 0 -16" stroke-width="2.4"/>
+    </svg>
+    <div class="floor-line"></div>
+  </div>
+
+  <div class="capsule" aria-label="活動資訊">
+    <div class="label">WORKSHOP INFO</div>
+    <div class="cap-date"><span class="d">116/01/23</span><span class="yw">(六)</span></div>
+    <div class="cap-time">13:00-17:20</div>
+    <ul class="info">
+      <li><b>日期</b><span>116/01/23(六)</span></li>
+      <li><b>地點</b><span>第五醫療大樓5樓552會議室<br><small style="color:var(--sub)">世界咖啡館時段依組別至552會議室、554會議室、556會議室、558會議室</small></span></li>
+      <li><b>對象</b><span>教學訓練計畫主持人、教學訓練計畫執行者、教學負責人、educator</span></li>
+      <li><b>學分</b><span>全程參與者可取得：<br>院內臨床教師學分(基礎技能)：a.課程設計1.5分、b.教學技巧2.5分<br>教學訓練計畫主持人訓練證明<br>各醫事職類繼續教育積分(申請中)</span></li>
+      <li><b>主辦</b><span>奇美醫院教學部</span></li>
+    </ul>
+    <div class="status">
+      <div class="stat"><small>報名截止日</small><strong id="stDeadline">116/01/16</strong></div>
+      <div class="stat"><small>剩餘名額</small><strong id="stSeats">確認中</strong></div>
+      <div class="stat hot"><small>距活動日</small><strong id="stCount">--<span class="u">天</span></strong></div>
+    </div>
+    <div><a class="cta big" href="#entry">立即報名<span class="arr">→</span><span class="due">116/01/16截止</span></a></div>
+  </div>
+</section>
+
+<!-- ============ FLOW ============ -->
+<section class="wrap sec" id="flow">
+  <div class="sec-head">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1B1B1B" stroke-width="2"><path d="M5 21V4" /><path d="M5 4h12l-3 4 3 4H5" fill="#FF8A3D"/></svg>
+    <span class="en">PROGRAM</span><span class="zh">課程流程</span>
+  </div>
+  <div class="tl" id="timeline"></div>
+</section>
+
+<!-- ============ WORLD CAFE ============ -->
+<section class="wrap sec" id="cafe">
+  <div class="sec-head">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1B1B1B" stroke-width="2"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z" fill="#FFD54A"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16M8 2.5c-1 1.2 1 2.3 0 3.5M12 2.5c-1 1.2 1 2.3 0 3.5"/></svg>
+    <span class="en">WORLD CAFÉ</span><span class="zh">世界咖啡館</span>
+  </div>
+  <div class="cafe-intro">
+    <p>學員分為4組，<strong>各組於指定會議室進行討論</strong>，由北醫教師與本院種子教師依序至各會議室引導。每30分鐘進行一個主題，<strong>每位學員皆會參與4個主題的討論</strong>，分組僅影響討論順序。組別由教學部於報名後安排，並於活動前以email通知</p>
+    <svg viewBox="0 0 200 120" fill="none" stroke="#1B1B1B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <ellipse cx="100" cy="100" rx="90" ry="14" fill="#FFFDF8"/>
+      <path d="M40 92 h30 l-4 -30 h-22z" fill="#FF8A3D"/>
+      <path d="M85 92 h30 l-4 -30 h-22z" fill="#33B89A"/>
+      <path d="M130 92 h30 l-4 -30 h-22z" fill="#FF6F9F"/>
+      <path d="M50 54 q-5 -7 0 -14 q5 -7 0 -14 M95 54 q-5 -7 0 -14 q5 -7 0 -14 M140 54 q-5 -7 0 -14 q5 -7 0 -14" stroke-width="2.2"/>
+      <path d="M168 40 l10 -10 M172 52 l14 -2 M160 30 l2 -14" stroke-width="2.2"/>
+    </svg>
+  </div>
+
+  <div class="themes" id="themes"></div>
+
+  <div class="route-box">
+    <div class="panel route-pick">
+      <h3>各組討論順序</h3>
+      <p class="hint">收到分組通知後，請點選所屬組別，即可查看各時段的討論主題</p>
+      <div class="gbtns" id="gbtns"></div>
+      <div class="rot-wrap"><table class="rot" id="rot" aria-label="世界咖啡館討論順序表"></table></div>
+      <div class="route-say" id="routeSay"></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee tags" aria-hidden="true" style="margin-top:80px;border-top:1.5px solid var(--ink)"><div class="track" id="mq2"></div></div>
+
+<!-- ============ FORM ============ -->
+<section class="wrap sec" id="entry">
+  <div class="form-sec">
+    <div class="v-label">ENTRY FORM</div>
+    <div>
+      <div class="sec-head" style="margin-bottom:46px">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1B1B1B" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2" fill="#FFD54A"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+        <span class="en">REGISTRATION</span><span class="zh">線上報名｜116/01/16截止</span>
+      </div>
+
+      <div class="panel closed-note" id="closedNote"></div>
+
+      <form id="regForm" class="form-grid" novalidate>
+        <!-- STEP 1 -->
+        <div class="panel step">
+          <div class="say">請先填寫基本資料</div>
+          <div class="step-h"><span class="no">01</span><h3>基本資料<small>個人資料與職類</small></h3></div>
+          <div class="fields">
+            <div class="field" data-f="empId">
+              <label for="empId">人事號<span class="req">*</span></label>
+              <input type="text" id="empId" name="empId" autocomplete="off" inputmode="text" maxlength="12">
+              <span class="err">請填寫人事號</span>
+            </div>
+            <div class="field" data-f="name">
+              <label for="name">姓名<span class="req">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" maxlength="20">
+              <span class="err">請填寫姓名</span>
+            </div>
+            <div class="field" data-f="title">
+              <label for="title">職稱<span class="req">*</span></label>
+              <input type="text" id="title" name="title" maxlength="30" placeholder="例：主治醫師、藥師、組長">
+              <span class="err">請填寫職稱</span>
+            </div>
+            <div class="field full" data-f="profession">
+              <span class="lab">職類<span class="req">*</span></span>
+              <div class="chip-group" role="radiogroup" aria-label="職類">
+                <div class="chip-row" id="chipDoc"><span class="rl">醫師</span></div>
+                <div class="chip-row" id="chipAllied"><span class="rl">醫事</span></div>
+              </div>
+              <span class="err">請選擇職類</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="panel step">
+          <div class="say">可複選</div>
+          <div class="step-h"><span class="no">02</span><h3>目前教學任務<small>請勾選所有符合的項目</small></h3></div>
+          <div class="field full" data-f="tasks">
+            <div class="tasks" id="taskBox"></div>
+            <div class="other-input" id="otherWrap">
+              <div class="field" data-f="otherText">
+                <label for="otherText">其他教學任務<span class="req">*</span></label>
+                <input type="text" id="otherText" maxlength="40" placeholder="請簡要說明">
+                <span class="err">請說明其他教學任務</span>
+              </div>
+            </div>
+            <span class="err">請至少勾選一項</span>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="panel step">
+          <div class="say">通知將寄至此信箱</div>
+          <div class="step-h"><span class="no">03</span><h3>聯絡資訊<small>報名成功通知、分組通知及行前提醒將寄至此信箱</small></h3></div>
+          <div class="fields">
+            <div class="field span2" data-f="email">
+              <label for="email">電子信箱<span class="req">*</span></label>
+              <input type="email" id="email" autocomplete="email" maxlength="80" placeholder="例：a12345@mail.chimei.org.tw">
+              <span class="err">請確認電子信箱格式</span>
+            </div>
+            <div class="field" data-f="ext">
+              <label for="ext">分機或簡碼<span class="req">*</span></label>
+              <input type="tel" id="ext" inputmode="numeric" maxlength="6" placeholder="例：57429">
+              <span class="err">分機或簡碼請填寫數字</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="submit-zone">
+          <p>送出前將顯示資料確認畫面。每個人事號限報名一次，如需修改或取消報名，請洽教學部</p>
+          <button type="submit" class="btn-go" id="btnGo">確認報名資料 →</button>
+        </div>
+      </form>
+
+      <!-- SUCCESS -->
+      <div class="panel success" id="success" aria-live="polite">
+        <div class="burst"></div>
+        <div class="inner">
+          <div class="boom">報名成功！</div>
+          <p class="msg" id="successMsg"></p>
+          <ul class="sum" id="successSum"></ul>
+          <div class="cal-btns">
+            <button class="pill dark" type="button" id="calIcs">加入Outlook行事曆</button>
+            <a class="pill" id="calOutlookWeb" target="_blank" rel="noopener">Outlook網頁版</a>
+            <a class="pill" id="calGoogle" target="_blank" rel="noopener">Google日曆</a>
+          </div>
+          <div class="remind">
+            <span>系統將於下列時間寄送行前提醒</span>
+            <span><b>116/01/14(四)</b> 09:00</span>
+            <span><b>116/01/23(六)</b> 09:00(活動當日)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<a class="cta cta-float" id="ctaFloat" href="#entry">立即報名<span class="arr">→</span></a>
+
+<!-- CONFIRM DIALOG -->
+<dialog id="confirmDlg">
+  <div class="panel dlg">
+    <h3>請確認報名資料</h3>
+    <p class="hint">資料確認無誤後，請按「確定送出」</p>
+    <ul class="sum" id="confirmSum"></ul>
+    <div class="dlg-btns">
+      <button class="pill" type="button" id="btnBack">返回修改</button>
+      <button class="pill dark" type="button" id="btnSend">確定送出</button>
+    </div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>ORGANIZER</h4>
+        <p>奇美醫療財團法人奇美醫院教學部</p>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <p>教學部 楊宜婷<br>分機57429／簡碼1764</p>
+      </div>
+      <div>
+        <h4>VENUE</h4>
+        <p>奇美醫院第五醫療大樓5樓<br>552會議室、554會議室、556會議室、558會議室</p>
+      </div>
+    </div>
+    <p class="copy">116年度訓練計畫評估委員會(PEC)工作坊線上報名</p>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   設定區：部署 Apps Script 後，把網址貼到 API_URL
+   API_URL 留空時為「展示模式」，不會真的寫入資料
+   ========================================================= */
+const API_URL = '';
+
+const EVENT = {
+  title: '116年度訓練計畫評估委員會(PEC)工作坊',
+  startLocal: '2027-01-23T13:00:00+08:00',
+  endLocal:   '2027-01-23T17:20:00+08:00',
+  startUTC: '20270123T050000Z',
+  endUTC:   '20270123T092000Z',
+  location: '奇美醫院第五醫療大樓5樓552會議室',
+  deadline: '2027-01-16T23:59:59+08:00',
+  detail: '主辦：奇美醫院教學部\n13:00報到，13:10開始\n世界咖啡館時段(14:50-17:00)依組別至552會議室、554會議室、556會議室、558會議室\n組別將於活動前以email通知\n聯絡窗口：教學部 楊宜婷 分機57429'
+};
+
+const DOCTORS = ['西醫','中醫','牙醫'];
+const ALLIED  = ['藥事','醫事放射','醫事檢驗','護理','營養','呼吸治療','聽力','物理治療','職能治療','臨床心理','語言治療'];
+const TASKS = [
+  {v:'教學訓練計畫主持人', d:''},
+  {v:'教學訓練計畫執行者', d:''},
+  {v:'教學負責人', d:''},
+  {v:'educator', d:''},
+  {v:'其他', d:'請於下方說明'}
+];
+const THEMES = [
+  {k:'A', t:'PEC運作方式', b:['PEC','運作方式'], l:['北醫教師','黃駿豐副部長']},
+  {k:'B', t:'APE撰寫', b:['APE','撰寫'], l:['北醫教師','蔡長志主任']},
+  {k:'C', t:'訓練計畫書撰寫品質', b:['訓練計畫書','撰寫品質'], l:['北醫教師','林琪馨督導']},
+  {k:'D', t:'計畫成效/指標管理', b:['計畫成效/','指標管理'], l:['北醫教師','黃淑芬專員']}
+];
+const GROUPS = [
+  {n:1, room:'552', c:'var(--g1)'},
+  {n:2, room:'554', c:'var(--g2)'},
+  {n:3, room:'556', c:'var(--g3)'},
+  {n:4, room:'558', c:'var(--g4)'}
+];
+const ROUNDS = [
+  {s:'14:50', e:'15:20'}, {s:'15:20', e:'15:50'}, {s:'16:00', e:'16:30'}, {s:'16:30', e:'17:00'}
+];
+// 第 g 組在第 r 輪上的主題：(g - r + 4) % 4 —— 依活動文件輪轉表
+const themeOf = (g, r) => THEMES[(g - r + 4) % 4];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- marquee ---------- */
+(function(){
+  const a = 'PEC × APE × WORLD CAFÉ / PROGRAM EVALUATION COMMITTEE WORKSHOP / CBME IN PRACTICE / ';
+  $('#mq1').textContent = a.repeat(6);
+  const tags = ['#院內臨床教師學分','#課程設計1.5分','#教學技巧2.5分','#教學訓練計畫主持人訓練證明','#職類繼續教育積分申請中','#CBME','#PEC','#APE','#世界咖啡館','#訓練計畫書'];
+  const html = tags.map(t => `<span>${t}</span>`).join('');
+  $('#mq2').innerHTML = html + html + html + html;
+})();
+
+/* ---------- timeline ---------- */
+(function(){
+  const rows = [
+    {s:'13:00', e:'13:10', t:'報到', type:'rest'},
+    {s:'13:10', e:'13:20', t:'長官致詞'},
+    {s:'13:20', e:'14:00', t:'CBME實踐－訓練計畫主持人責任', w:'北醫教師', tag:'552會議室'},
+    {s:'14:00', e:'14:40', t:'訓練計畫評估與精進－PEC', w:'北醫教師', tag:'552會議室'},
+    {s:'14:40', e:'14:50', t:'休息', type:'rest'},
+    {s:'14:50', e:'17:00', t:'世界咖啡館', type:'cafe'},
+    {s:'17:00', e:'17:20', t:'綜合討論(Q & A)', tag:'552會議室'},
+    {s:'17:20', e:'',      t:'賦歸', type:'rest'}
+  ];
+  $('#timeline').innerHTML = rows.map(r => {
+    const time = `<div class="tl-time">${r.s}${r.e ? '-' + r.e : ''}</div>`;
+    if (r.type === 'cafe') {
+      return `<div class="tl-row cafe">${time}<div class="panel tl-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <h3>世界咖啡館｜4主題分組討論</h3><a class="tag" href="#cafe" style="text-decoration:none">分組與會議室安排 ↓</a>
+        </div>
+        <div class="cafe-rounds">${ROUNDS.map((x,i)=>`<div><b>第${i+1}輪</b>${x.s}-${x.e}</div>`).join('')}</div>
+        <div style="font-size:15px;margin-top:10px">15:50-16:00休息</div>
+      </div></div>`;
+    }
+    return `<div class="tl-row ${r.type||''}">${time}<div class="panel tl-card">
+      <div><h3>${r.t}</h3>${r.w ? `<div class="who">主講者｜${r.w}</div>` : ''}</div>
+      ${r.tag ? `<span class="tag">${r.tag}</span>` : ''}
+    </div></div>`;
+  }).join('');
+})();
+
+/* ---------- themes / rotation / rooms ---------- */
+(function(){
+  $('#themes').innerHTML = THEMES.map(th => `<div class="panel theme">
+    <div class="letter">${th.k}</div>
+    <h3>${th.b.map(x=>`<span>${x}</span>`).join('')}</h3>
+    <div class="lect">引導講師<span>${th.l[0]}</span><span>${th.l[1]}</span></div>
+  </div>`).join('');
+
+  $('#gbtns').innerHTML = GROUPS.map((g,i) =>
+    `<button type="button" class="gbtn" data-g="${i}" aria-pressed="false"><i style="background:${g.c}"></i>第${g.n}組</button>`).join('');
+
+  let html = '<thead><tr><th class="rh"></th>' +
+    GROUPS.map(g => `<th style="background:${g.c}">第${g.n}組<br><small style="font-weight:500">${g.room}會議室</small></th>`).join('') + '</tr></thead><tbody>';
+  ROUNDS.forEach((r, ri) => {
+    html += `<tr><th class="rh">第${ri+1}輪<small>${r.s}-${r.e}</small></th>` +
+      GROUPS.map((g, gi) => { const th = themeOf(gi, ri); return `<td data-g="${gi}"><b>${th.k}</b><span class="nm">${th.b.map(x=>`<span>${x}</span>`).join('')}</span></td>`; }).join('') + '</tr>';
+  });
+  $('#rot').innerHTML = html + '</tbody>';
+
+
+  let picked = null;
+  document.querySelectorAll('.gbtn').forEach(b => b.addEventListener('click', () => {
+    const g = +b.dataset.g;
+    picked = picked === g ? null : g;
+    document.querySelectorAll('.gbtn').forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.g === picked)));
+    $('#rot').classList.toggle('has-pick', picked !== null);
+    document.querySelectorAll('#rot td').forEach(td => td.classList.toggle('on', +td.dataset.g === picked));
+    if (picked === null) { $('#routeSay').innerHTML = ''; return; }
+    const seq = ROUNDS.map((_, ri) => `<span class="chip">${themeOf(picked, ri).k}</span>`).join(' → ');
+    $('#routeSay').innerHTML = `第${GROUPS[picked].n}組於<b>${GROUPS[picked].room}會議室</b>進行討論，討論順序為${seq}`;
+  }));
+})();
+
+/* ---------- form chips & tasks ---------- */
+(function(){
+  const chip = v => `<label class="chip"><input type="radio" name="profession" value="${v}"><span>${v}</span></label>`;
+  $('#chipDoc').insertAdjacentHTML('beforeend', DOCTORS.map(chip).join(''));
+  $('#chipAllied').insertAdjacentHTML('beforeend', ALLIED.map(chip).join(''));
+  $('#taskBox').innerHTML = TASKS.map(t => `<label class="task"><input type="checkbox" name="tasks" value="${t.v}">
+    <span class="card"><b>${t.v}</b>${t.d ? `<small>${t.d}</small>` : ''}
+    <span class="stamp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B1B1B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span></span></label>`).join('');
+  $('#taskBox').addEventListener('change', () => {
+    const on = !!document.querySelector('input[name=tasks][value="其他"]:checked');
+    $('#otherWrap').classList.toggle('show', on);
+    if (on) $('#otherText').focus();
+    clearBad('tasks');
+  });
+  document.querySelectorAll('input[name=profession]').forEach(r => r.addEventListener('change', () => clearBad('profession')));
+  ['empId','name','title','email','ext','otherText'].forEach(id => $('#'+id).addEventListener('input', () => clearBad(id)));
+})();
+function clearBad(f){ const el = document.querySelector(`.field[data-f="${f}"]`); if (el) el.classList.remove('bad'); }
+function markBad(f){ const el = document.querySelector(`.field[data-f="${f}"]`); if (el) el.classList.add('bad'); return el; }
+
+function collect(){
+  const tasks = [...document.querySelectorAll('input[name=tasks]:checked')].map(x => x.value);
+  const other = $('#otherText').value.trim();
+  return {
+    empId: $('#empId').value.trim().toUpperCase(),
+    name: $('#name').value.trim(),
+    title: $('#title').value.trim(),
+    profession: (document.querySelector('input[name=profession]:checked') || {}).value || '',
+    tasks: tasks.map(t => t === '其他' && other ? `其他(${other})` : t),
+    email: $('#email').value.trim(),
+    ext: $('#ext').value.trim()
+  };
+}
+function validate(d){
+  const bad = [];
+  if (!/^[A-Za-z0-9]{3,12}$/.test(d.empId)) bad.push('empId');
+  if (!d.name) bad.push('name');
+  if (!d.title) bad.push('title');
+  if (!d.profession) bad.push('profession');
+  if (!d.tasks.length) bad.push('tasks');
+  else if (document.querySelector('input[name=tasks][value="其他"]:checked') && !$('#otherText').value.trim()) bad.push('otherText');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) bad.push('email');
+  if (!/^\d{3,6}$/.test(d.ext)) bad.push('ext');
+  return bad;
+}
+function sumHTML(d){
+  return [['人事號',d.empId],['姓名',d.name],['職稱',d.title],['職類',d.profession],['教學任務',d.tasks.join('、')],['電子信箱',d.email],['分機或簡碼',d.ext]]
+    .map(([k,v]) => `<li><b>${k}</b><span>${esc(v)}</span></li>`).join('');
+}
+
+let pending = null;
+$('#regForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = collect();
+  const bad = validate(d);
+  bad.forEach(markBad);
+  if (bad.length) {
+    const first = document.querySelector(`.field[data-f="${bad[0]}"]`);
+    first.scrollIntoView({behavior:'smooth', block:'center'});
+    return;
+  }
+  pending = d;
+  $('#confirmSum').innerHTML = sumHTML(d);
+  $('#confirmDlg').showModal();
+});
+$('#btnBack').addEventListener('click', () => $('#confirmDlg').close());
+$('#btnSend').addEventListener('click', async () => {
+  const btn = $('#btnSend');
+  btn.disabled = true; btn.textContent = '送出中…';
+  try {
+    let res;
+    if (!API_URL) {
+      await new Promise(r => setTimeout(r, 700));
+      res = {success:true};
+    } else {
+      const r = await fetch(API_URL, {method:'POST', body: JSON.stringify({action:'register', ...pending})});
+      res = await r.json();
+    }
+    if (!res.success) throw new Error(res.message || '報名未完成，請稍後再試');
+    $('#confirmDlg').close();
+    showSuccess(pending);
+  } catch (err) {
+    alertInDialog(err.message || '網路連線異常，請稍後再試');
+  } finally {
+    btn.disabled = false; btn.textContent = '確定送出';
+  }
+});
+function alertInDialog(msg){
+  let el = document.getElementById('dlgErr');
+  if (!el) { el = document.createElement('p'); el.id = 'dlgErr'; el.style.cssText = 'background:#1B1B1B;color:#FFD54A;font-weight:700;font-size:16px;padding:8px 14px;border-radius:10px;margin-bottom:14px'; $('#confirmSum').after(el); }
+  el.textContent = msg;
+}
+
+function showSuccess(d){
+  $('#regForm').style.display = 'none';
+  $('#successMsg').innerHTML = `${esc(d.name)}您好，您已完成報名。報名成功通知已寄至<b>${esc(d.email)}</b>，信中附有行事曆檔案。分組結果將於活動前另以email通知`;
+  $('#successSum').innerHTML = sumHTML(d);
+  const s = $('#success'); s.style.display = 'block';
+  s.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+/* ---------- calendar ---------- */
+function icsText(){
+  const e = s => s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');
+  const stamp = new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ChiMei Teaching Dept//PEC Workshop//ZH','CALSCALE:GREGORIAN','METHOD:PUBLISH',
+    'BEGIN:VEVENT','UID:pec-workshop-20270123@chimei-teaching','DTSTAMP:'+stamp,
+    'DTSTART:'+EVENT.startUTC,'DTEND:'+EVENT.endUTC,
+    'SUMMARY:'+e(EVENT.title),'LOCATION:'+e(EVENT.location),'DESCRIPTION:'+e(EVENT.detail),
+    'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+e('PEC工作坊將於明日13:00開始'),'TRIGGER:-P1D','END:VALARM',
+    'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+e('PEC工作坊將於1小時後開始'),'TRIGGER:-PT1H','END:VALARM',
+    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+}
+$('#calIcs').addEventListener('click', () => {
+  const blob = new Blob([icsText()], {type:'text/calendar;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'PEC工作坊_20270123.ics';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+$('#calGoogle').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+  + '&text=' + encodeURIComponent(EVENT.title)
+  + '&dates=' + EVENT.startUTC + '/' + EVENT.endUTC
+  + '&details=' + encodeURIComponent(EVENT.detail)
+  + '&location=' + encodeURIComponent(EVENT.location)
+  + '&ctz=Asia/Taipei';
+$('#calOutlookWeb').href = 'https://outlook.office.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent'
+  + '&subject=' + encodeURIComponent(EVENT.title)
+  + '&startdt=' + encodeURIComponent(EVENT.startLocal)
+  + '&enddt=' + encodeURIComponent(EVENT.endLocal)
+  + '&location=' + encodeURIComponent(EVENT.location)
+  + '&body=' + encodeURIComponent(EVENT.detail);
+
+/* ---------- status / countdown / deadline ---------- */
+(function(){
+  const days = Math.ceil((new Date(EVENT.startLocal) - new Date()) / 86400000);
+  $('#stCount').innerHTML = (days > 0 ? days : 0) + '<span class="u">天</span>';
+})();
+function closeForm(msg){
+  $('#regForm').style.display = 'none';
+  const n = $('#closedNote'); n.style.display = 'block'; n.textContent = msg;
+}
+async function loadStatus(){
+  if (new Date() > new Date(EVENT.deadline)) { closeForm('報名已於116/01/16截止，如有疑問請洽教學部 楊宜婷 分機57429'); }
+  if (!API_URL) {
+    document.body.insertAdjacentHTML('beforeend', '<div class="demo-flag">展示模式：尚未連接後台</div>');
+    return;
+  }
+  try {
+    const r = await fetch(API_URL + '?action=status');
+    const s = await r.json();
+    if (!s.success) return;
+    if (s.capacity > 0) {
+      const left = Math.max(s.capacity - s.count, 0);
+      $('#stSeats').innerHTML = left + '<span class="u">位</span>';
+      if (left === 0) closeForm('報名名額已滿，如需候補請洽教學部 楊宜婷 分機57429');
+    } else {
+      $('#stSeats').textContent = '確認中';
+    }
+    if (s.open === false && s.reason) closeForm(s.reason);
+  } catch (e) { /* 讀不到狀態時維持預設畫面 */ }
+}
+loadStatus();
+
+/* ---------- 浮動報名按鈕 ---------- */
+(function(){
+  const fl = $('#ctaFloat');
+  let heroOut = false, formIn = false;
+  const upd = () => fl.classList.toggle('show', heroOut && !formIn && $('#regForm').style.display !== 'none');
+  new IntersectionObserver(([e]) => { heroOut = !e.isIntersecting && e.boundingClientRect.bottom < 0; upd(); }).observe($('.capsule'));
+  new IntersectionObserver(([e]) => { formIn = e.isIntersecting; upd(); }, {threshold:0.05}).observe($('#entry'));
+})();
+</script>
+</body>
+</html>
