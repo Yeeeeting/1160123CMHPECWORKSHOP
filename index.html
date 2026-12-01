@@ -420,7 +420,7 @@ main,header,footer,.marquee{overflow-x:clip}
     <span class="en">WORLD CAFÉ</span><span class="zh">世界咖啡館</span>
   </div>
   <div class="cafe-intro">
-    <p>學員分為4組，<strong>各組於指定會議室進行討論</strong>，由北醫教師與本院種子教師依序至各會議室引導。每30分鐘進行一個主題，<strong>每位學員皆會參與4個主題的討論</strong>，分組僅影響討論順序。組別由教學部於報名後安排，並於活動前以email通知</p>
+    <p>學員分為4組，<strong>各組於指定會議室進行討論</strong>，由北醫教師與本院種子教師依序至各會議室引導。每30分鐘進行一個主題，<strong>每位學員皆會參與4個主題的討論</strong>，分組僅影響討論順序。組別由教學部安排，於116/01/14(四)行前提醒信中公告</p>
     <svg viewBox="0 0 200 120" fill="none" stroke="#1B1B1B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <ellipse cx="100" cy="100" rx="90" ry="14" fill="#FFFDF8"/>
       <path d="M40 92 h30 l-4 -30 h-22z" fill="#FF8A3D"/>
@@ -436,7 +436,7 @@ main,header,footer,.marquee{overflow-x:clip}
   <div class="route-box">
     <div class="panel route-pick">
       <h3>各組討論順序</h3>
-      <p class="hint">收到分組通知後，請點選所屬組別，即可查看各時段的討論主題</p>
+      <p class="hint">收到行前提醒信後，請點選所屬組別，即可查看各時段的討論主題</p>
       <div class="gbtns" id="gbtns"></div>
       <div class="rot-wrap"><table class="rot" id="rot" aria-label="世界咖啡館討論順序表"></table></div>
       <div class="route-say" id="routeSay"></div>
@@ -510,7 +510,7 @@ main,header,footer,.marquee{overflow-x:clip}
         <!-- STEP 3 -->
         <div class="panel step">
           <div class="say">通知將寄至此信箱</div>
-          <div class="step-h"><span class="no">03</span><h3>聯絡資訊<small>報名成功通知、分組通知及行前提醒將寄至此信箱</small></h3></div>
+          <div class="step-h"><span class="no">03</span><h3>聯絡資訊<small>報名成功通知及行前提醒(含分組公告)將寄至此信箱</small></h3></div>
           <div class="fields">
             <div class="field span2" data-f="email">
               <label for="email">電子信箱<span class="req">*</span></label>
@@ -605,7 +605,7 @@ const EVENT = {
   endUTC:   '20270123T092000Z',
   location: '奇美醫院第五醫療大樓5樓552會議室',
   deadline: '2027-01-16T23:59:59+08:00',
-  detail: '主辦：奇美醫院教學部\n13:00報到，13:10開始\n世界咖啡館時段(14:50-17:00)依組別至552會議室、554會議室、556會議室、558會議室\n組別將於活動前以email通知\n聯絡窗口：教學部 楊宜婷 分機57429'
+  detail: '主辦：奇美醫院教學部\n13:00報到，13:10開始\n世界咖啡館時段(14:50-17:00)依組別至552會議室、554會議室、556會議室、558會議室\n組別於116/01/14(四)行前提醒信中公告\n聯絡窗口：教學部 楊宜婷 分機57429'
 };
 
 const DOCTORS = ['西醫','中醫','牙醫'];
@@ -805,7 +805,7 @@ function alertInDialog(msg){
 
 function showSuccess(d){
   $('#regForm').style.display = 'none';
-  $('#successMsg').innerHTML = `${esc(d.name)}您好，您已完成報名。報名成功通知已寄至<b>${esc(d.email)}</b>，信中附有行事曆檔案。分組結果將於活動前另以email通知`;
+  $('#successMsg').innerHTML = `${esc(d.name)}您好，您已完成報名。報名成功通知已寄至<b>${esc(d.email)}</b>，信中附有行事曆檔案。分組結果將於116/01/14(四)行前提醒信中公告`;
   $('#successSum').innerHTML = sumHTML(d);
   const s = $('#success'); s.style.display = 'block';
   s.scrollIntoView({behavior:'smooth', block:'start'});
